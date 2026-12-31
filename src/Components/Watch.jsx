@@ -50,6 +50,7 @@ const Watch = () => {
 
     return (
         <div>
+            <h1>STOPWATCH</h1>
             <h1>{hour} : {minute} : {second} : {millisecond}</h1>
             <button onClick={starthandler}>Start</button>
             <button onClick={stophandler}>Stop</button>
